@@ -93,7 +93,6 @@ public class Player : MonoBehaviour
     {
         yield return new WaitForSeconds(animationDuration > 0f ? animationDuration + 0.1f : 0.1f);
 
-        if (barrel != null)
-            Destroy(barrel);
+        if (barrel != null) Destroy(barrel);
     }
 }
